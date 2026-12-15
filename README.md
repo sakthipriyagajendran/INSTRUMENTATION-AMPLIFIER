@@ -25,15 +25,16 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 # TABULATION:
 | S.No | V1 (Volts) | V2 (Volts) | Vo = (Rf/R1)[1 + (2R’/R)] (V2 − V1) (Theoretical) | Vo (Practical) |
 |------|------------|------------|---------------------------------------------------|----------------|
-| 1    |            |            |                                                   |                |
-| 2    |            |            |                                                   |                |
-| 3    |            |            |                                                   |                |
+| 1    |     1      |    0.5     |                       2.70                        |     2.63       |
+| 2    |     2      |     1      |                       5.24                        |     5.01       |
+| 3    |     3      |    1.5     |                       8.10                        |     7.60       |
 # MODEL GRAPH:
 
 <img width="678" height="334" alt="image" src="https://github.com/user-attachments/assets/137f0429-9132-4da7-8832-c19c000f1db8" />
 
 # PRACTICAL GRAPH:
-PASTE UR GRAPH HERE.
+<img width="875" height="1153" alt="image" src="https://github.com/user-attachments/assets/ed2232e9-6e0c-4409-8dc7-fb7f890b03a9" />
+
 
 # PROCEDURE:
 
