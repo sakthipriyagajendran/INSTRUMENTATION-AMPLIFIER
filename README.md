@@ -46,6 +46,10 @@ Vo = RF/R1[1+ 2R’/R][V2-V1]
 6.	Check the theoretical value with the experimental value.
 7.	The output voltage is obtained in the Multimeter and the input and output voltage waveforms are plotted in a graph sheet.
 
+## SIMULATED OUTPUT ##
+<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/f83fdad9-2071-4787-82c6-b97dfeb9c974" />
+
+
   # RESULT:
 Thus an instrumentation amplifier was constructed and  tested using op-amp IC 741.
 
